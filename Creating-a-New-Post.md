@@ -3,8 +3,10 @@ In order to have your post imported from GitHub into Wordpress, add this YAML Fr
 ```
 ---
 post_title: 'Post Title'
+author: Darren Sim
 layout: post_type_probably_post
 published: true_or_false
+post_date: 2017-12-08 21:34:54
 ---
 Post goes here.
 ```
